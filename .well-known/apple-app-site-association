@@ -1,0 +1,25 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "<CHANGE_THIS_#TEAM_ID>.com.example.centabit"
+        ],
+        "paths": [
+          "*"
+        ],
+        "components": [
+          {
+            "/": "/*"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "<CHANGE_THIS_#TEAM_ID>.com.example.centabit"
+    ]
+  }
+}
